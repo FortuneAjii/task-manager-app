@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet", href="taskmanager.css">
+</head>
+<body>
+    <h1>TheTMapp</h1>
+    <h3>Today's Tasks</h3>
+
+    <div class="taskcard">
+        <label>Task
+            <input type="text" id="task", placeholder="e.g housekeeping" required>
+        </label> <br>
+        <label>Due date
+            <input type="date" id="date" required>
+        </label> <br>
+        <label>Priority Level
+            <select id="Priority">
+                <option>Not Important</option>
+                <option>Important</option>
+                <option>Super Important</option>
+            </select>
+        </label> <br>
+        <button  id="addbtn">Add Task!</button>
+    </div>
+
+    <div class="categorycard">
+       <button data-filter="all">All</button>
+    <button data-filter="pending">Pending</button>
+    <button data-filter="completed">Completed</button>
+    <button data-filter="overdue">Overdue</button>
+    </div>
+    <ul id="taskList"></ul>
+
+<script src="taskmanager.js"></script>
+</body>
+</html>
