@@ -1,6 +1,11 @@
+* {
+    box-sizing: border-box;
+}
 
 body{
     background-color:#0B1B3F;
+    margin: 0;
+    padding: 20px;
     margin-left: 300px;
     font-family: "Segoe UI", system-ui, -apple-system, sans-serif; line-height: 1.5;
    background: linear-gradient(to bottom, #0B1B3F, #080b13);
@@ -17,6 +22,7 @@ h3{
 .taskcard{
     background-color: #16294F;
     border-radius: 10px;
+    width: 100%;
     border: 5px solid, #2B4A8F;
     width: 400px;
     padding: 15px;
@@ -48,6 +54,7 @@ h3{
 }
 button{
     background-color: #2F6BFF;
+    color: ghostwhite;
     font-size: 15px;
    padding: 15px;
     border-radius: 10px;
@@ -59,6 +66,7 @@ button{
 .categorycard{
     display: flex;
     gap: 10px;
+    width: 100%;
     padding-top: 20px;
 
 }
@@ -66,6 +74,7 @@ button{
 #taskList {
   list-style: none;
   padding: 0;
+  width: 100%;
   max-width: 440px;
   color: ghostwhite;
 }
@@ -113,6 +122,7 @@ button{
 /* Query for Small phones */
 @media (max-width: 380px) {
   body {
+    
     padding: 12px;
   }
   h1 { font-size: 1.5rem; }
