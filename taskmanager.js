@@ -42,13 +42,22 @@ addBtn.addEventListener("click", function () {
 });
 
 // Filter buttons 
+// Filter buttons 
 for (let i = 0; i < filterButtons.length; i++) {
   filterButtons[i].addEventListener("click", function () {
     filter = filterButtons[i].dataset.filter;   // reads data-filter="..."
+
+    // take the highlight off every filter button
+    for (let j = 0; j < filterButtons.length; j++) {
+      filterButtons[j].classList.remove("selected");
+    }
+
+    // put the highlight on the one that was clicked
+    filterButtons[i].classList.add("selected");
+
     show();
   });
 }
-
 //  Draw the tasks on the page
 function show() {
   list.innerHTML = "";                                   // empty the list first
@@ -61,11 +70,12 @@ function show() {
     const overdue = !task.done && task.date !== "" && task.date < today;
 
     // Skip tasks that don't match the selected filter
+    // (a completed task has done = true, so Pending skips it)
     if (filter === "pending" && task.done) continue;
     if (filter === "completed" && !task.done) continue;
     if (filter === "overdue" && !overdue) continue;
 
-    // Build the row: text + delete button
+    // Build the row: text + delete button + complete button
     const li = document.createElement("li");
 
     const text = document.createElement("span");
@@ -82,6 +92,19 @@ function show() {
     });
 
     li.append(text, deleteBtn);
+
+    // Only show the Complete button on tasks that are not done yet
+    if (!task.done) {
+      const completeBtn = document.createElement("button");
+      completeBtn.textContent = "Complete";
+      completeBtn.addEventListener("click", function () {
+        task.done = true;                                // mark this task as done
+        save();
+        show();
+      });
+      li.append(completeBtn);
+    }
+
     list.append(li);
   }
 }

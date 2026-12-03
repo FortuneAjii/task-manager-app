@@ -71,6 +71,19 @@ button{
 
 }
 
+.categorycard button {
+    background-color: transparent;
+    color: ghostwhite;
+    border: 1px solid #2F6BFF;
+}
+.categorycard button:hover {
+    background-color: rgba(102, 89, 207, 0.2);
+}
+.categorycard button.selected {
+    background-color: #2F6BFF;                   
+    color: white;
+}
+
 #taskList {
   list-style: none;
   padding: 0;
