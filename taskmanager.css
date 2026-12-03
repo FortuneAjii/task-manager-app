@@ -42,15 +42,24 @@ h3{
     font-size: 1rem;
     border-radius: 10px;
     border-style: none;
-    border-left: 5px solid;
+    border: 2px solid;
     border-color: blue;
     padding: 8px;
 }
-.taskcard select{
+.taskcard select {
+    background-color: #0F2250;
+    color: ghostwhite;
     font-size: 1rem;
-     border-radius: 10px;
-    border-style: none;
+    border: 2px solid blue;
+    border-radius: 10px;
     padding: 8px;
+}
+.taskcard button{
+  background-color: transparent;
+  border:  2px solid #2F6BFF;
+}
+.taskcard button:hover{
+  background-color:  #2F6BFF;
 }
 button{
     background-color: #2F6BFF;
@@ -60,8 +69,7 @@ button{
     border-radius: 10px;
     border-style: none;
     cursor: pointer;
-     transition: transform 0.3s cubic-bezier(0.34, 1.8, 0.64, 1),
-                background-color 0.2s;
+  
 }
 .categorycard{
     display: flex;

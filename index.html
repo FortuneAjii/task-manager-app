@@ -8,14 +8,11 @@
 </head>
 <body>
     <h1>TheTMapp</h1>
-    <h3>Today's Tasks</h3>
+    <h3>Monthly Tasks</h3>
 
     <div class="taskcard">
         <label>Task
             <input type="text" id="task", placeholder="e.g housekeeping" required>
-        </label> <br>
-        <label>Due date
-            <input type="date" id="date" required>
         </label> <br>
         <label>Priority Level
             <select id="Priority">
@@ -24,7 +21,11 @@
                 <option>Super Important</option>
             </select>
         </label> <br>
-        <button  id="addbtn">Add Task!</button>
+        <label>Due date
+            <input type="date" id="date" required>
+        </label> <br>
+        
+        <button  id="addbtn">Add Task</button>
     </div>
 
     <div class="categorycard">
