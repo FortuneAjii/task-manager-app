@@ -43,14 +43,14 @@ h3{
     border-radius: 10px;
     border-style: none;
     border: 2px solid;
-    border-color: blue;
+    border-color: #3B6FD9;
     padding: 8px;
 }
 .taskcard select {
     background-color: #0F2250;
     color: ghostwhite;
     font-size: 1rem;
-    border: 2px solid blue;
+    border: 2px solid #3B6FD9;
     border-radius: 10px;
     padding: 8px;
 }
